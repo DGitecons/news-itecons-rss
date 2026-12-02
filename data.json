@@ -1,5 +1,10 @@
 [
     {
+        "imagem": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjYvMTIvMDIvbzUxNXdzanc1X2J1aWxkaW5nX2xjYV9jYXBhXzIuanBnIl0sWyJwIiwidGh1bWIiLCI2NDB4NjQwIyJdXQ?sha=bf31afb780686014",
+        "titulo": "Plataforma Building LCA capacity",
+        "descricao": "Avaliação e comunicação do desempenho ambiental"
+    },
+    {
         "imagem": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjYvMTEvMTEvMXB5YXpoOHpjZV9mb2dvYWNjZXB0LmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCMiXV0?sha=fce3cfdea0be4dae",
         "titulo": "Plataforma ACCEPT+",
         "descricao": "Marcação CE dos produtos de construção"
@@ -18,10 +23,5 @@
         "imagem": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjUvMDcvMDgvOWhsd2c0dXRsNV9hbmVjb2ljYV9jYXBhLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCMiXV0?sha=9a9b59fe80e9660c",
         "titulo": "Câmara Anecoica em Portugal",
         "descricao": "Ensaios Acústicos | Itecons"
-    },
-    {
-        "imagem": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjUvMDMvMjQvOThlZjhtczJ4bF9jYXBhLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCMiXV0?sha=549c41903bb90cfe",
-        "titulo": "Laboratório de Calibração",
-        "descricao": "Nova Acreditação"
     }
 ]
